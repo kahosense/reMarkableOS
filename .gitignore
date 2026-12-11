@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+*.local
+.env
+.env.*
+config.json
+*.key
+*.pem
+id_ed25519*
